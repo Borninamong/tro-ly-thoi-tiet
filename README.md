@@ -24,7 +24,5 @@
 
 # \## Cách chạy
 
-# &#x20;   python main.py
-
-
+# &#x20;   py main.py
 
